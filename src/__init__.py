@@ -1,0 +1,1 @@
+"""Bottle counter application package."""

@@ -1,0 +1,12 @@
+# Runtime dependencies - Raspberry Pi 3 Model B, Raspberry Pi OS
+Flask>=3.0.0
+flask-cors>=4.0.0
+
+# GPIO access (ships with Raspberry Pi OS as python3-rpi.gpio)
+RPi.GPIO>=0.7.0
+
+# SQL Server driver (needs FreeTDS: sudo apt install freetds-dev)
+pymssql>=2.3.0
+
+# Environment-variable configuration
+python-dotenv>=1.0.0
