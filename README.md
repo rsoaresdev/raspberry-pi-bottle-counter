@@ -131,3 +131,7 @@ manage_services.sh      systemd unit management
 
 Raspberry Pi OS, Python 3.11+, FreeTDS (`freetds-dev`, for `pymssql`), and a
 reachable SQL Server instance.
+
+## License
+
+[MIT](LICENSE)
